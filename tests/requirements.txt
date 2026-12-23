@@ -11,7 +11,7 @@ pytest-xdist
 Pillow==9.4.0
 # Use pre-compiled wheel from packagecloud
 dlib==19.24.2.post1
-flask-cors==3.0.10
+flask-cors==6.0.0
 flask==2.2.2
 gpiozero==1.6.2
 imutils>=0.5.4,<1.0.0
